@@ -137,3 +137,12 @@ Nhập tên gói:""")
 
 if (__name__ == "__main__"):
     main()
+
+"""
+(1) Phân tích giải pháp
+Thiết kế Class: Nêu rõ cách bạn sử dụng Name Mangling (__) để giấu password và plan.
+khi đặt tiền tố __ python sẽ tự động đổi tên nội bộ, từ đó giúp ngăn chặn việc truy cập hoặc chỉnh sửa từ bên ngoài
+
+Phân biệt Method: Giải thích ngắn gọn cách Class Method ảnh hưởng đến tất cả các Instance hiện có.
+Class Attribute max_profiles ảnh hưởng tất cả, giúp thay đổi chỉ bằng 1 lần cập nhật
+"""
